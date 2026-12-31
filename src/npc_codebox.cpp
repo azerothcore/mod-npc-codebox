@@ -94,6 +94,7 @@ player.
 */
 #include "Chat.h"
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "Player.h"
 #include "ScriptedCreature.h"
 #include "ScriptedGossip.h"
